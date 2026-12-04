@@ -28,6 +28,18 @@ Installers verify the MD5 of every staged file. They refuse to run during Play-i
 
 ![House exterior: front-left, front-right, rear and close-up](images/house_exterior_renders.png)
 
+**In-engine render.** A house with an attached garage.
+
+![In-engine render of a house with attached garage](images/ue_house_garage_render.png)
+
+**Reference markup.** Real-world photos traced in red (roof lines, windows, doors) to drive accurate modelling.
+
+![Reference markup, front elevation](images/reference_markup_front.png)
+
+![Reference markup, side elevation](images/reference_markup_side.png)
+
+Reference photos are Google Street View imagery, used for visual reference only.
+
 **Street furniture kit.** Contact sheet of the 21-asset kit.
 
 ![Street furniture kit contact sheet](images/street_furniture_kit.png)
