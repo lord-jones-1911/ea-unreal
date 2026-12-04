@@ -1,6 +1,6 @@
 # EA — a DayZ inspired prototype built in Unreal Engine 5.8
 
-A solo project by Lord Jones (X: [@lord_jones_1911](https://x.com/lord_jones_1911)). EA is a playable Unreal Engine 5.8 environment of a real 1990s–2000s English housing estate in Ratby, Leicestershire.
+A solo project by Lord Jones (X: [@lord_jones_1911](https://x.com/lord_jones_1911)). EA is a playable Unreal Engine 5.8 environment of a real 1990s–2000s English housing estate.
 
 The scene has a day/night cycle and no mains power, so every light stays off. Some houses are boarded up with steel security screens. Some houses can be entered.
 
