@@ -24,13 +24,13 @@ Installers verify the MD5 of every staged file. They refuse to run during Play-i
 
 ## Screenshots
 
+**House exterior.** One of the estate's detached houses modelled from open data and real measurements: front-left, front-right, rear and close-up (Blender renders of the same mesh used in Unreal).
+
+![House exterior: front-left, front-right, rear and close-up](images/house_exterior_renders.png)
+
 **Street furniture kit.** Contact sheet of the 21-asset kit.
 
 ![Street furniture kit contact sheet](images/street_furniture_kit.png)
-
-**Street greenery.** Street-level views. These are Blender QA renders; the houses are simplified shells.
-
-![Street-level greenery, Blender QA renders with simplified house shells](images/street_greenery_perspectives.png)
 
 **Empty interiors.** Cutaways of the ground floor and the first floor.
 
